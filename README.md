@@ -1,105 +1,110 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:30206B,100:0878CE&height=220&section=header&text=MOAZ&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20SAAS%20BUILDER&descAlignY=60&descSize=16" width="100%" />
+<img src="assets/hero.svg" width="100%" alt="Moaz Developer Portfolio" />
 
-### Building Ideas Into Real Products
+<br/>
 
-Creating modern software, scalable SaaS platforms, and intelligent digital solutions.
+### FULL-STACK DEVELOPER · SAAS BUILDER · TECH ENTREPRENEUR
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/moazazazzael-beep)
-[![Repositories](https://img.shields.io/badge/Repositories-Explore-6C63FF?style=for-the-badge)](https://github.com/moazazazzael-beep?tab=repositories)
+**I turn ideas into digital products.**
 
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm **Moaz**, a Full-Stack Developer and SaaS Builder passionate about transforming ideas into practical digital products.
-
-I focus on building scalable applications, business platforms, and software solutions with an emphasis on performance, security, and user experience.
-
-- 🚀 Building SaaS products and web applications.
-- ⚙️ Developing backend systems and APIs.
-- 🤖 Exploring AI-powered applications.
-- 🏗️ Designing scalable software architectures.
-- 🔐 Improving application security and performance.
-
----
-
-## ⚡ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=php,js,python,html,css,laravel,react,nextjs,nodejs,mysql,git,github,cloudflare&theme=dark&perline=7" />
+[GitHub Profile](https://github.com/moazazazzael-beep) · [Explore Projects](https://github.com/moazazazzael-beep?tab=repositories)
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics
+## `01` — ABOUT ME
+
+I'm **Moaz**, a developer passionate about building software products, SaaS platforms, and modern web applications.
+
+I enjoy transforming complex ideas into practical digital experiences through thoughtful engineering and product-focused development.
+
+- Building SaaS applications and business platforms.
+- Developing backend systems and APIs.
+- Exploring AI-powered software solutions.
+- Designing scalable application architectures.
+- Focusing on security, performance, and usability.
+
+## `02` — TECHNOLOGY
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=moazazazzael-beep&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moazazazzael-beep&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=moazazazzael-beep&theme=tokyonight&hide_border=true&background=0D1117" />
+| Backend | Frontend | Infrastructure |
+|:---:|:---:|:---:|
+| Node.js | React | Git |
+| Express | TypeScript | GitHub |
+| Python | EJS | GitHub Actions |
+| FastAPI | | |
+| PostgreSQL | | |
 
 </div>
 
+*Technologies listed here are based on the public projects currently showcased.*
+
+## `03` — SELECTED PROJECTS
+
+### SER — NexaBot
+
+**AI-powered WhatsApp Sales SaaS**
+
+A multi-tenant sales automation platform featuring AI-powered customer conversations, product information integration, and business dashboards.
+
+**Stack:** Node.js · Express · EJS · PostgreSQL · Groq API
+
+[EXPLORE PROJECT →](https://github.com/moazazazzael-beep/Ser)
+
 ---
 
-## 🚀 Featured Projects
+### Pharma-Connect
+
+**B2B Pharmacy Platform**
+
+A pharmacy and distributor connectivity project featuring medicine discovery, distributor offers, ordering workflows, and chatbot functionality.
+
+**Stack:** Python · FastAPI · React · TypeScript · PostgreSQL
+
+*Forked project — original source attribution is available in the repository.*
+
+[EXPLORE PROJECT →](https://github.com/moazazazzael-beep/Pharma-Connect)
+
+## `04` — GITHUB ACTIVITY
 
 <div align="center">
 
-<a href="https://github.com/moazazazzael-beep/Ser">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=moazazazzael-beep&repo=Ser&theme=tokyonight&hide_border=true" />
-</a>
+<img src="https://github-readme-stats.vercel.app/api?username=moazazazzael-beep&show_icons=true&hide_border=true&bg_color=080B16&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1" width="100%" alt="GitHub statistics" />
 
-<a href="https://github.com/moazazazzael-beep/Pharma-Connect">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=moazazazzael-beep&repo=Pharma-Connect&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/moazazazzael-beep/Mopi">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=moazazazzael-beep&repo=Mopi&theme=tokyonight&hide_border=true" />
-</a>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moazazazzael-beep&layout=compact&hide_border=true&bg_color=080B16&title_color=A78BFA&text_color=CBD5E1" width="100%" alt="Most used languages" />
 
 </div>
 
----
-
-## 🎯 What I'm Working On
-
-| Focus | Mission |
-|---|---|
-| SaaS | Building scalable digital products |
-| AI | Integrating intelligent capabilities |
-| Backend | Designing reliable architectures |
-| Security | Making applications safer |
-| Innovation | Turning ideas into useful products |
-
----
-
-## 🐍 Contribution Activity
+## `05` — CONTRIBUTION GRAPH
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/moazazazzael-beep/moazazazzael-beep/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+<img src="output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution animation" />
 
 </div>
 
+## `06` — CURRENT DIRECTION
+
+| Focus | Goal |
+|:---|:---|
+| SaaS Engineering | Build useful digital products |
+| AI Integration | Create practical intelligent features |
+| Backend Architecture | Build reliable systems |
+| Security | Improve application protection |
+| Innovation | Turn ideas into products |
+
 ---
 
 <div align="center">
 
-### Build. Innovate. Scale.
+### BUILD. INNOVATE. IMPROVE.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0878CE,50:30206B,100:080B16&height=120&section=footer" width="100%" />
+**Thanks for visiting my GitHub profile.**
 
-**Thanks for visiting my profile!**
+<sub>Designed & built by Moaz · Egypt</sub>
 
 </div>
